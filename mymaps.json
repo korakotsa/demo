@@ -1,0 +1,90 @@
+[
+  {
+    "Name_EN": "Place 1",
+    "Name_CN": "深水埗",
+    "Google_Lat": 22.3290705,
+    "Google_Lon": 114.1515,
+    "URL_AMAP": "https://surl.amap.com/3buZifOW1l5hU",
+    "TPYE_PLACE": "Shopping",
+    "FLAG": "",
+    "REG": "CHINA",
+    "DETAILS": "รายละเอียด"
+  },
+  {
+    "Name_EN": "Place 2",
+    "Name_CN": "深水埗",
+    "Google_Lat": 22.3290705,
+    "Google_Lon": 114.1515,
+    "URL_AMAP": "https://surl.amap.com/3buZifOW1l5hU",
+    "TPYE_PLACE": "F&B",
+    "FLAG": "",
+    "REG": "CHINA",
+    "DETAILS": "รายละเอียด"
+  },
+  {
+    "Name_EN": "Place 3",
+    "Name_CN": "深水埗",
+    "Google_Lat": 22.5162133,
+    "Google_Lon": 113.943,
+    "URL_AMAP": "https://surl.amap.com/3buZifOW1l5hU",
+    "TPYE_PLACE": "Sight",
+    "FLAG": "YES",
+    "REG": "CHINA",
+    "DETAILS": "รายละเอียด"
+  },
+  {
+    "Name_EN": "Place 4",
+    "Name_CN": "深水埗",
+    "Google_Lat": 22.535401,
+    "Google_Lon": 113.9351,
+    "URL_AMAP": "https://surl.amap.com/3buZifOW1l5hU",
+    "TPYE_PLACE": "Park",
+    "FLAG": "YES",
+    "REG": "CHINA",
+    "DETAILS": "รายละเอียด"
+  },
+  {
+    "Name_EN": "Place 5",
+    "Name_CN": "深水埗",
+    "Google_Lat": 22.5951465,
+    "Google_Lon": 113.9655,
+    "URL_AMAP": "https://surl.amap.com/3buZifOW1l5hU",
+    "TPYE_PLACE": "Shop & Dine",
+    "FLAG": "",
+    "REG": "CHINA",
+    "DETAILS": "รายละเอียด"
+  },
+  {
+    "Name_EN": "Place 6",
+    "Name_CN": "深水埗",
+    "Google_Lat": 22.5951465,
+    "Google_Lon": 113.9655,
+    "URL_AMAP": "https://surl.amap.com/3buZifOW1l5hU",
+    "TPYE_PLACE": "Photogenic",
+    "FLAG": "",
+    "REG": "CHINA",
+    "DETAILS": "รายละเอียด"
+  },
+  {
+    "Name_EN": "Place 7",
+    "Name_CN": "深水埗",
+    "Google_Lat": 22.7063134,
+    "Google_Lon": 114.0302,
+    "URL_AMAP": "https://surl.amap.com/3buZifOW1l5hU",
+    "TPYE_PLACE": "Landmark",
+    "FLAG": "",
+    "REG": "CHINA",
+    "DETAILS": "รายละเอียด"
+  },
+  {
+    "Name_EN": "Place 8",
+    "Name_CN": "深水埗",
+    "Google_Lat": 22.8202353,
+    "Google_Lon": 114.1188,
+    "URL_AMAP": "https://surl.amap.com/3buZifOW1l5hU",
+    "TPYE_PLACE": "Others",
+    "FLAG": "",
+    "REG": "CHINA",
+    "DETAILS": "รายละเอียด"
+  }
+]
